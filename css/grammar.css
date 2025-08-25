@@ -1,0 +1,198 @@
+@charset "utf-8";
+ body {
+      margin: 0;
+      font-family: 'Noto Sans KR', sans-serif;
+      background-color: #f6fcfe;
+      color: #333;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 40px;
+      background-color: #ffffff;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .logo img {
+      width: 120px;
+    }
+
+    .nav {
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav a {
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 600;
+      color: #333;
+      position: relative;
+    }
+
+    .nav a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 0%;
+      height: 2px;
+      background-color: #00aaff;
+      transition: 0.3s;
+    }
+
+    .nav a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+
+    .progress-wrapper {
+      margin-bottom: 40px;
+    }
+
+    .progress-label {
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .progress-bar {
+      width: 100%;
+      background-color: #d6f0fa;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 26px;
+    }
+
+    .progress-fill {
+      width: 60%;
+      background-color: #00aaff;
+      color: white;
+      text-align: right;
+      padding-right: 10px;
+      line-height: 26px;
+      font-weight: 700;
+      border-radius: 20px 0 0 20px;
+      transition: width 1.2s ease-in-out;
+    }
+    
+    #daily-grammar {
+  background: #f4f9fb;
+  padding: 80px 20px;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+.daily-grammar-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#daily-grammar h2 {
+  font-size: 40px;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+.grammar-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grammar-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.grammar-card h3 {
+  color: #2980b9;
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+.grammar-card p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #444;
+}
+
+.start-btn {
+  margin-top: 30px;
+  padding: 12px 30px;
+  border: none;
+  background-color: #3498db;
+  color: white;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: #2d89c8;
+}
+
+    
+
+    textarea {
+      width: 100%;
+      height: 180px;
+      padding: 15px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      background-color: #f2f9fc;
+      resize: vertical;
+    }
+
+    button {
+      background-color: #00aaff;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      margin-top: 20px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #008ecc;
+    }
+
+    #results {
+      margin-top: 30px;
+      padding: 20px;
+      background-color: #ffffff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      min-height: 50px;
+    }
+
+    .error {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    .suggestion {
+      color: blue;
+      font-style: italic;
+    }
